@@ -1,0 +1,65 @@
+CDS: The sequence overlapping the two contigs (from ESTs) is displayed
+in upper case.
+
+    atgatgtatcaacaacaaccaaaaaatcaaaaacaatgtaaaaatattgcactacatggt
+    tattgtcgaaatagtgataaatgcgaatttagtcacgaattaacacctcagcaacaacaa
+    caacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaa
+    caacaacaacaacaacaacaacaacaacaaaattcaaacggcaatggaagtaataataca
+    gcaacatcaaataacccaataattagtccaaacagtaatatagcatcaccattaaagaaa
+    tctccaatagataatttaacaacatcatttcaaaatttaagtacaaatcaacaaacaaat
+    catcattgggcagatcattttcaatcaggaataccagaatatataccaaaacagcaatta
+    caacaattacaacaacagcagctattacaacaacaacagcagcaagcattacttttacaa
+    caacaacagcaacaaaattatgacgatgatcagcatttatacccttatggtgataactca
+    gtggatgattatgaacaacatcaatatgaaccacaaccacaaccaaataatggtattgat
+    ccaaatatgaataatcaattccagattaataattttgtagcagcacaaatgagaaatgca
+    tcaccacaatcatatcaacaacaattccagcaaccaaatccttcaccacaatcatcatca
+    cagcaacaacaacaacaacaacaacaacaacaacaggcggtttatcAATTACAGCAACAA
+    ATTTTACAACATATGAAACAACAAGCATTACAGCaacaacaacaacagcaacaacaacca
+    tcatcacaacctttagcacaaaatccatcattacaaaataataataataaacttttacaa
+    ttacaacttcaacaacatttacaacaaattcaagctgcacaacaacaagcacaaatcaat
+    caatcatatacaccatacccatcctattcacaatcagtaattcgaaataaaccaggtaga
+    agaaatataggttctttctttatgtctgaatctttaaaacaagatattttaaatcaaaaa
+    tcattattatatttaactcttgacccaaatgatccaagaattaaaaatataccaccaatg
+    ttaaataaatatcattcactatatccattagatcatgatgcatcaagagaaaaccaaggt
+    aaaatgtttggatatataacttcagtatataaagctattagtacattggatggtttacct
+    tatgcaattagaagagttgaaggttttagactatcaagtgagtatgcattacaagctgct
+    gaaacttggagaaatattcaacatccaaatattgtatcattaaaagaaatttttgttagt
+    aaagaatttggtgataatagttcattattttttacatatgaatttttcccaggatcagaa
+    acattggaaagtaaatatctaagtcaaagtggtaatccattaagtgaaagtgtattatgg
+    agttttatatgtcaaattacatcagcattaaagacaattcattcagcaggattagtttgt
+    cgtgtaattcatccaagtaagatattattaactggaaagaataggattcgaatgaatggt
+    gttggtatatttgatgtggtgaatttcgatactccacgtattttagcacagtatcaacat
+    gaagatctattgttatttggtagattaatattgacattggcatgtagatccgctcaatca
+    actactactaccaatctttcgaaatcaatcgaatatgtatcaaatcagtatagtaaagaa
+    ttgtataatctaattgtatatctattaaccaaaccagttataaacctaccaaatatcgat
+    gaagtggtgttgatgattagtggaagacttttgcaagagaataattatcttcatacctac
+    actgatgacctcgagactgaactctctaaagaatatgagaatggtcgtctctttagattg
+    gttacaaagttgggtttcatcaatgaacgtccactctatgatatggatccacgttggtct
+    gaaactggtgataggtatctaatcaaattgtttcgtgactacatctttcatcaagtctac
+    gatgatggtactcctgtgctcgacttttaccatgttgttgaaaccctcaataaattggat
+    tgtggtgtcgatgaaaaaatacttttaatgtctagagatgaacaatcacttttggtagtc
+    agttataaagatttaaaaaaatgtatagactctgctttttcagaattggtctctcaaaaa
+    tctcatatctag
+
+Protein sequence derived from ESTs that cover the gap between two
+contigs.
+
+    MMYQQQPKNQKQCKNIALHGYCRNSDKCEFSHELTPQQQQQQQQQQQQQQQQQQQQQQQQ
+    QQQQQQQQQQNSNGNGSNNTATSNNPIISPNSNIASPLKKSPIDNLTTSFQNLSTNQQTN
+    HHWADHFQSGIPEYIPKQQLQQLQQQQLLQQQQQQALLLQQQQQQNYDDDQHLYPYGDNS
+    VDDYEQHQYEPQPQPNNGIDPNMNNQFQINNFVAAQMRNASPQSYQQQFQQPNPSPQSSS
+    QQQQQQQQQQQQAVYQLQQQILQHMKQQALQQQQQQQQPSSQPLAQNPSLQNNNNKLLQL
+    QLQQHLQQIQAAQQQAQINQSYTPYPSYSQSVIRNKPGRRNIGSFFMSESLKQDILNQKS
+    LLYLTLDPNDPRIKNIPPMLNKYHSLYPLDHDASRENQGKMFGYITSVYKAISTLDGLPY
+    AIRRVEGFRLSSEYALQAAETWRNIQHPNIVSLKEIFVSKEFGDNSSLFFTYEFFPGSET
+    LESKYLSQSGNPLSESVLWSFICQITSALKTIHSAGLVCRVIHPSKILLTGKNRIRMNGV
+    GIFDVVNFDTPRILAQYQHEDLLLFGRLILTLACRSAQSTTTTNLSKSIEYVSNQYSKEL
+    YNLIVYLLTKPVINLPNIDEVVLMISGRLLQENNYLHTYTDDLETELSKEYENGRLFRLV
+    TKLGFINERPLYDMDPRWSETGDRYLIKLFRDYIFHQVYDDGTPVLDFYHVVETLNKLDC
+    GVDEKILLMSRDEQSLLVVSYKDLKKCIDSAFSELVSQKSHI
+
+-- pfey April 2022
+
+# 
+
+return to [pan3 Gene Page](https://dictycr.org/gene/DDB_G0279129)

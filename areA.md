@@ -1,0 +1,9 @@
+Significantly down-regulated after infection with *Legionella
+pneumophila* and underexpressed in uninfected *dupA* mutants (Li *et
+al*. Cell Host Microbe. 2009 Sep 17;6(3):253-67).
+
+Gareth Bloomfield, December 2010
+
+# 
+
+return to [1](http://dictycr/gene/areA)

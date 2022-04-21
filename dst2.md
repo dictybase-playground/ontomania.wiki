@@ -1,0 +1,4 @@
+The Schleicher group suggests DstB as name for this kinase, it might be
+the only GCK-V representative in D. discoideum (see svkA).
+
+Meino Rohlfs

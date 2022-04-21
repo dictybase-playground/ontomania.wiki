@@ -1,0 +1,8 @@
+McfF is a mitochondrial carrier family protein (MCF). By sequence
+similarity, it is predicted transport iron across the mitochondrial
+membrane.
+
+For more information, read a summary of what is known about
+[Mitochondrial Carrier Family
+(MCF)](Mitochondrial_Carrier_Family_(MCF) "wikilink") proteins (kindly
+provided by Gerard Klein and Michel Satre).
